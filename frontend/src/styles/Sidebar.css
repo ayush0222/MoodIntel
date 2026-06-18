@@ -1,0 +1,59 @@
+.sidebar-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.48);
+  z-index: 2500;
+}
+
+.slide-sidebar {
+  position: fixed;
+  top: 0;
+  left: -340px;
+  width: 320px;
+  height: 100vh;
+  background: #0f172a;
+  z-index: 3000;
+  padding: 28px 24px;
+  transition: left 0.3s ease;
+  box-shadow: 14px 0 45px rgba(0, 0, 0, 0.28);
+}
+
+.slide-sidebar.show {
+  left: 0;
+}
+
+.slide-sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.slide-sidebar-header h2 {
+  color: white;
+  font-size: 24px;
+}
+
+.slide-sidebar-header button {
+  border: none;
+  background: transparent;
+  color: white;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+.slide-sidebar a {
+  display: block;
+  color: #e5e7eb;
+  text-decoration: none;
+  padding: 15px 16px;
+  border-radius: 14px;
+  margin-bottom: 10px;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.slide-sidebar a:hover {
+  background: #1e293b;
+  color: white;
+}

@@ -1,0 +1,145 @@
+.video-ai-layout {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 28px;
+}
+
+.video-control-card,
+.video-result-card {
+  min-height: 500px;
+}
+
+.upload-box,
+.camera-box,
+.preview-box,
+.caption-section {
+  background: #f8fafc;
+  padding: 22px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+.upload-box h3,
+.camera-box h3,
+.preview-box h3,
+.caption-section h3,
+.video-result-card h3 {
+  color: #2563eb;
+  margin-bottom: 12px;
+}
+
+.upload-box p {
+  color: #64748b;
+  margin-top: 10px;
+}
+
+.video-screen {
+  width: 100%;
+  max-height: 330px;
+  border-radius: 20px;
+  background: #0f172a;
+  object-fit: cover;
+}
+
+.camera-message {
+  background: #eef2ff;
+  padding: 12px 14px;
+  border-radius: 12px;
+  margin-top: 14px;
+  color: #334155;
+  font-weight: 600;
+}
+
+.video-result-grid {
+  margin-bottom: 22px;
+}
+
+.status-list {
+  background: #f8fafc;
+  padding: 18px;
+  border-radius: 16px;
+  margin-bottom: 22px;
+}
+
+.status-list p {
+  margin-bottom: 10px;
+  color: #374151;
+  line-height: 1.6;
+}
+
+.video-result-card ul {
+  padding-left: 22px;
+  color: #374151;
+  line-height: 1.8;
+}
+
+@media (max-width: 1000px) {
+  .video-ai-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.video-prompt-card {
+  background: linear-gradient(135deg, #fff7ed, #eff6ff);
+  padding: 24px;
+  border-radius: 22px;
+  margin-bottom: 24px;
+  border: 1px solid #fed7aa;
+}
+
+.video-prompt-card h2 {
+  color: #0f172a;
+  margin-bottom: 12px;
+}
+
+.video-prompt-card p {
+  max-width: 850px;
+  margin: 0 auto 24px auto;
+  padding: 18px;
+  border-radius: 18px;
+  background: linear-gradient(135deg,#fff7ed,#eff6ff);
+  border:1px solid #fed7aa;
+}
+
+.video-prompt-box {
+  background: white;
+  padding:14px;
+  margin-top:12px;
+  border-radius:12px;
+
+}
+
+.video-prompt-box h3 {
+  color: #ea580c;
+  margin-bottom: 10px;
+}
+
+.video-prompt-box ul {
+  padding-left: 20px;
+  line-height: 1.8;
+  color: #334155;
+}
+
+.video-prompt-box p{
+  max-height:120px;
+  overflow-y:auto;
+  line-height:1.6;
+}
+
+.live-expression-card {
+  margin-top: 14px;
+  padding: 16px;
+  border-radius: 16px;
+  background: #f8fafc;
+  border: 1px solid #dbeafe;
+}
+
+.live-expression-card h3 {
+  margin-bottom: 8px;
+  color: #0f172a;
+}
+
+.live-expression-card p {
+  margin: 6px 0;
+  color: #334155;
+}

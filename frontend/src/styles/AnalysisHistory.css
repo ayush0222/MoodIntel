@@ -1,0 +1,14 @@
+.history-page{
+  padding:40px;
+}
+
+.history-table{
+  width:100%;
+  background:white;
+  border-radius:15px;
+}
+
+.history-table th{
+  background:#2563eb;
+  color:white;
+}

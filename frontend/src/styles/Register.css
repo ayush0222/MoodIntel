@@ -1,0 +1,46 @@
+@import "./Login.css";
+
+.register-card {
+  width: 520px;
+}
+
+.register-card .auth-badge {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.register-card .auth-submit-btn {
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #22c55e
+  );
+}
+
+.register-card .auth-submit-btn:hover {
+  background: linear-gradient(
+    135deg,
+    #1d4ed8,
+    #16a34a
+  );
+}
+
+.register-card .auth-card h2,
+.register-card h2 {
+  color: #0f172a;
+}
+
+.register-card select {
+  cursor: pointer;
+}
+
+.register-card input,
+.register-card select {
+  background: #fff;
+}
+
+@media (max-width: 768px) {
+  .register-card {
+    width: 100%;
+  }
+}

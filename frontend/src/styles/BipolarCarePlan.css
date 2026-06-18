@@ -1,0 +1,155 @@
+.care-risk-hero {
+  padding: 34px;
+  border-radius: 30px;
+  margin-bottom: 28px;
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  box-shadow: 0 18px 45px rgba(0,0,0,0.1);
+}
+
+.care-risk-hero span {
+  font-weight: 900;
+}
+
+.care-risk-hero h1 {
+  font-size: 46px;
+  margin: 12px 0;
+}
+
+.care-stats-box {
+  background: rgba(255,255,255,0.65);
+  padding: 22px;
+  border-radius: 22px;
+  min-width: 280px;
+}
+
+.care-stats-box p {
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.care-high {
+  background: linear-gradient(135deg, #fee2e2, #fecaca);
+  color: #991b1b;
+}
+
+.care-moderate {
+  background: linear-gradient(135deg, #fef3c7, #fde68a);
+  color: #92400e;
+}
+
+.care-low {
+  background: linear-gradient(135deg, #dcfce7, #bbf7d0);
+  color: #166534;
+}
+
+.care-pattern-card,
+.care-list-card,
+.doctor-card,
+.care-note {
+  background: white;
+  padding: 26px;
+  border-radius: 26px;
+  box-shadow: 0 14px 38px rgba(0,0,0,0.08);
+}
+
+.care-pattern-card {
+  margin-bottom: 28px;
+}
+
+.pattern-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.pattern-tags span {
+  background: #eff6ff;
+  color: #1d4ed8;
+  padding: 10px 15px;
+  border-radius: 999px;
+  font-weight: 900;
+}
+
+.care-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.care-list-card h2,
+.doctor-card h2 {
+  color: #0f172a;
+  margin-bottom: 18px;
+}
+
+.care-list-card ul {
+  padding-left: 22px;
+  line-height: 1.9;
+  color: #374151;
+}
+
+.care-list-card li {
+  margin-bottom: 8px;
+}
+
+.doctor-card {
+  margin-top: 28px;
+  background: #eff6ff;
+}
+
+.doctor-card p {
+  color: #1e3a8a;
+  line-height: 1.8;
+  font-weight: 800;
+}
+
+.care-note {
+  margin-top: 28px;
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+}
+
+.care-note p {
+  color: #9a3412;
+  line-height: 1.8;
+}
+
+@media (max-width: 900px) {
+  .care-risk-hero {
+    flex-direction: column;
+  }
+
+  .care-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.care-action-row {
+  display: flex;
+  gap: 16px;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+
+.care-action-row button {
+  border: none;
+  padding: 14px 22px;
+  border-radius: 14px;
+  background: #2563eb;
+  color: white;
+  font-weight: 900;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.care-action-row button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(37, 99, 235, 0.25);
+}
+
+.care-action-row .secondary-action {
+  background: #0f172a;
+}

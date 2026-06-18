@@ -1,0 +1,122 @@
+.overall-risk-card {
+  padding: 36px;
+  border-radius: 30px;
+  margin-bottom: 30px;
+  box-shadow: 0 18px 50px rgba(0,0,0,0.1);
+}
+
+.overall-risk-card span {
+  font-weight: 900;
+}
+
+.overall-risk-card h1 {
+  font-size: 46px;
+  margin: 12px 0;
+}
+
+.overall-risk-card p {
+  line-height: 1.7;
+}
+
+.bipolar-report-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 30px;
+}
+
+.bipolar-result-card {
+  padding: 28px;
+  border-radius: 26px;
+  box-shadow: 0 14px 38px rgba(0,0,0,0.08);
+}
+
+.bipolar-result-card h2 {
+  margin-bottom: 16px;
+}
+
+.risk-pill {
+  display: inline-block;
+  padding: 9px 15px;
+  border-radius: 999px;
+  font-weight: 900;
+  background: rgba(255,255,255,0.65);
+  margin-bottom: 16px;
+}
+
+.bipolar-result-card h3 {
+  margin-bottom: 12px;
+}
+
+.bipolar-result-card p {
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.bipolar-result-card ul {
+  padding-left: 20px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.stats-grid div {
+  background: rgba(255,255,255,0.65);
+  padding: 14px;
+  border-radius: 14px;
+}
+
+.stats-grid span {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 6px;
+  opacity: 0.8;
+}
+
+.stats-grid b {
+  font-size: 22px;
+}
+
+.risk-low {
+  background: linear-gradient(135deg, #dcfce7, #bbf7d0);
+  color: #166534;
+}
+
+.risk-moderate {
+  background: linear-gradient(135deg, #fef3c7, #fde68a);
+  color: #92400e;
+}
+
+.risk-high {
+  background: linear-gradient(135deg, #fee2e2, #fecaca);
+  color: #991b1b;
+}
+
+.symptoms-card ul {
+  padding-left: 22px;
+  line-height: 1.9;
+  color: #374151;
+}
+
+.bipolar-note-card {
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  padding: 24px;
+  border-radius: 24px;
+}
+
+.bipolar-note-card p {
+  color: #9a3412;
+  line-height: 1.8;
+}
+
+@media (max-width: 1000px) {
+  .bipolar-report-grid {
+    grid-template-columns: 1fr;
+  }
+}

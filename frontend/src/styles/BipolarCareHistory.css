@@ -1,0 +1,63 @@
+.care-history-list {
+  display: grid;
+  gap: 24px;
+}
+
+.care-history-card {
+  background: white;
+  padding: 28px;
+  border-radius: 26px;
+  box-shadow: 0 14px 38px rgba(0,0,0,0.08);
+}
+
+.history-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.history-top h2 {
+  color: #2563eb;
+  font-size: 30px;
+}
+
+.history-top p,
+.history-top span {
+  color: #64748b;
+  font-weight: 700;
+}
+
+.care-history-card h3 {
+  color: #0f172a;
+  margin: 18px 0 12px;
+}
+
+.history-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.history-tags span {
+  background: #eff6ff;
+  color: #1d4ed8;
+  padding: 9px 14px;
+  border-radius: 999px;
+  font-weight: 900;
+}
+
+.care-history-card ul {
+  padding-left: 22px;
+  line-height: 1.8;
+  color: #374151;
+}
+
+.history-note {
+  margin-top: 18px;
+  background: #fff7ed;
+  color: #9a3412;
+  padding: 16px;
+  border-radius: 16px;
+  font-weight: 700;
+}
